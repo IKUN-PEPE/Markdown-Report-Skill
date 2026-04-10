@@ -1,5 +1,5 @@
 ---
-name: md-report
+name: Markdown Report Skill
 description: Use when the user asks for a Markdown report, analysis, summary, troubleshooting writeup, review, or any structured Markdown document that should follow a polished, professional reporting format.
 version: 1.0.0
 author: YongJie
@@ -12,7 +12,7 @@ tags:
   - professional
 ---
 
-# MD Report
+# Markdown Report Skill
 
 Generate professional, structured Markdown reports with consistent metadata, numbering, icons, tables, and Mermaid diagrams.
 

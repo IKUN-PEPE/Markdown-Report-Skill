@@ -8,7 +8,7 @@
 
 ### 1. 安装
 
-将 `skills/md-report/` 文件夹整体复制到 Claude 项目中即可使用。
+将 `skills/Markdown Report Skill/` 文件夹整体复制到 Claude 项目中即可使用。
 
 ### 2. 激活
 
@@ -34,7 +34,7 @@ Claude：识别为 Type D，生成日常汇报格式。
 ## 📦 目录结构
 
 ```text
-skills/md-report/
+skills/Markdown Report Skill/
 ├── SKILL.md
 ├── README.md
 ├── references/
